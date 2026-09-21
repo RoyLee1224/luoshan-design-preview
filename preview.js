@@ -15,17 +15,20 @@
   }
 
   function select() {
-    const key = frames.some(frame => '#' + frame.dataset.design === location.hash)
-      ? location.hash.slice(1)
-      : '2a';
+    const target = document.getElementById(location.hash.slice(1));
+    const key = target?.closest('.design-frame')?.dataset.design || '2a';
     for (const frame of frames) frame.hidden = frame.dataset.design !== key;
     for (const link of links) {
       if (link.hash === '#' + key) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     }
-    document.title = '羅山學堂｜' + links.find(link => link.hash === '#' + key).textContent;
+    document.title = '抱抱熊學堂｜' + links.find(link => link.hash === '#' + key).textContent;
     resize();
-    window.scrollTo(0, 0);
+    if (target && target.id !== key) {
+      requestAnimationFrame(() => target.scrollIntoView({block: 'start'}));
+    } else {
+      window.scrollTo(0, 0);
+    }
   }
 
   for (const button of scaleButtons) {

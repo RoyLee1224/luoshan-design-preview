@@ -11,4 +11,6 @@
 .preview-zoom[hidden],.design-frame[hidden]{display:none!important}
 .preview-main{max-width:1328px;padding:24px;margin:0 auto}
 .design-frame{width:100%;overflow-x:auto;padding-bottom:18px;margin-bottom:24px}
+.design-frame [id^="2a-"]{scroll-margin-top:160px}
+@media(max-width:600px){.design-frame [id^="2a-"]{scroll-margin-top:260px}}
 @media(max-width:600px){.preview-bar{padding:12px}.preview-main{padding:16px 10px}.preview-note{font-size:12px}.preview-nav{gap:6px}.preview-nav a,.preview-zoom button{padding:7px 9px;font-size:12px}}
