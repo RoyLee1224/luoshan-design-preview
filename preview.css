@@ -1,0 +1,14 @@
+.preview-bar{position:sticky;top:0;z-index:10;background:#faf9f5;border-bottom:1px solid #d3d0c7;padding:16px 24px;color:#242920}
+.preview-heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:16px}
+.preview-heading>span{font-size:12px;color:#59604f;border:1px solid #bcc1b3;border-radius:4px;padding:2px 6px}
+.preview-note{margin:8px 0 12px;font-size:13px;line-height:1.6;color:#59604f}
+.preview-controls{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.preview-nav{display:flex;gap:8px;flex-wrap:wrap}
+.preview-nav a,.preview-zoom button{border:1px solid #cbcfc3;border-radius:5px;background:transparent;color:inherit;padding:8px 12px;font:500 13px/1.4 "Noto Sans TC",sans-serif;cursor:pointer}
+.preview-nav a[aria-current="page"],.preview-zoom button[aria-pressed="true"]{background:#354b36;border-color:#354b36;color:#fff}
+.preview-nav a:focus-visible,.preview-zoom button:focus-visible{outline:3px solid #9f593d;outline-offset:3px}
+.preview-zoom{display:flex;gap:5px}
+.preview-zoom[hidden],.design-frame[hidden]{display:none!important}
+.preview-main{max-width:1328px;padding:24px;margin:0 auto}
+.design-frame{width:100%;overflow-x:auto;padding-bottom:18px;margin-bottom:24px}
+@media(max-width:600px){.preview-bar{padding:12px}.preview-main{padding:16px 10px}.preview-note{font-size:12px}.preview-nav{gap:6px}.preview-nav a,.preview-zoom button{padding:7px 9px;font-size:12px}}
