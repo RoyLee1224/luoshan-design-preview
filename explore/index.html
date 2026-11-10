@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>抱抱熊學堂｜主視覺探索</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&amp;family=Iansui&amp;family=Huninn&amp;family=Chiron+GoRound+TC:wght@400;700&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Chiron+Hei+HK:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="explore.css?v=9">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>抱抱熊學堂｜主視覺探索</h1>
+    <p>配色、字體、Logo 的候選方案。選好之後網址會記住目前的組合，可以直接傳給大家。</p>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="try" aria-selected="true">套到網站上看</button>
+    <button role="tab" data-tab="compare">配色並排</button>
+    <button role="tab" data-tab="spec">配色規範</button>
+    <button role="tab" data-tab="fonts">字體</button>
+    <button role="tab" data-tab="logo">Logo</button>
+  </nav>
+</header>
+
+<main>
+  <!-- 1. 套到網站上看 -->
+  <section class="panel" id="tab-try">
+    <aside class="controls">
+      <fieldset><legend>配色</legend><div class="opts" id="opt-palette"></div></fieldset>
+      <fieldset><legend>底色</legend><div class="opts two" id="opt-bg"></div><p class="hint">底色可以單獨換。選了之後，三個區塊的底色也會往底色靠。</p></fieldset>
+      <fieldset><legend>色塊濃度</legend><div class="opts row" id="opt-k"></div><p class="hint" id="k-hint"></p></fieldset>
+      <fieldset><legend>字體搭配</legend><div class="opts" id="opt-pair"></div>
+        <details><summary>自己混搭</summary>
+          <label>標題 <select id="sel-title"></select></label>
+          <label>內文 <select id="sel-body"></select></label>
+        </details>
+      </fieldset>
+      <fieldset><legend>字級</legend><div class="opts row" id="opt-size"></div></fieldset>
+      <fieldset><legend>Logo</legend>
+        <label>熊 <select id="sel-bear"></select></label>
+        <label>底框 <select id="sel-base"></select></label>
+        <div class="logo-mini" id="logo-mini"></div>
+      </fieldset>
+      <fieldset><legend>裝置</legend><div class="opts row" id="opt-device"></div></fieldset>
+      <fieldset id="mobile-opts"><legend>手機版試驗</legend>
+        <label class="check"><input type="checkbox" id="chk-swipe2"> 「我們的理念」三張卡改成左右滑</label>
+        <label class="check"><input type="checkbox" id="chk-swipe"> 「學堂的一年」改成左右滑</label>
+        <label class="check"><input type="checkbox" id="chk-lean"> 卡片只留標題（精簡第一層）</label>
+      </fieldset>
+    </aside>
+    <div class="stage-wrap">
+      <div class="device" id="device"><iframe id="site" title="套用後的網站"></iframe></div>
+    </div>
+  </section>
+
+  <!-- 2. 配色並排 -->
+  <section class="panel" id="tab-compare" hidden>
+    <p class="lede">十組配色套在同一個首頁上。點任一張就會切到「套到網站上看」。</p>
+    <div class="compare" id="compare"></div>
+  </section>
+
+  <!-- 3. 配色規範 -->
+  <section class="panel" id="tab-spec" hidden>
+    <p class="lede">每組配色的色票。CMYK 是從螢幕色換算的參考值，正式印刷前請印刷廠打樣確認。對比度依 WCAG：一般文字要 4.5 以上，大標題要 3 以上。</p>
+    <div id="spec"></div>
+  </section>
+
+  <!-- 4. 字體 -->
+  <section class="panel" id="tab-fonts" hidden>
+    <p class="lede">都在 Google Fonts 上，免費、網站可以直接使用。「抱抱熊學堂」標題字之後會改用孩子的手寫字。</p>
+    <h2 class="sub">推薦的三組搭配</h2>
+    <div class="pairs" id="pairs"></div>
+    <h2 class="sub">標題字體</h2>
+    <div class="specimens" id="titles"></div>
+    <h2 class="sub">內文字體與字級</h2>
+    <div class="specimens" id="bodies"></div>
+  </section>
+
+  <!-- 5. Logo -->
+  <section class="panel" id="tab-logo" hidden>
+    <p class="lede">從原本的 Logo 描出熊、白線、Mihumisang 三層，各自可以換色。每一格下面是縮到 32px 的樣子（瀏覽器分頁的小圖示）。</p>
+    <div class="logo-grid" id="logo-grid"></div>
+    <h2 class="sub">放在網站上</h2>
+    <div class="lockups" id="lockups"></div>
+  </section>
+</main>
+
+<script src="data.js?v=9"></script>
+<script src="palette.js?v=9"></script>
+<script src="explore.js?v=9"></script>
+</body>
+</html>

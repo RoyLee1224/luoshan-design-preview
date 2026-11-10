@@ -22,7 +22,22 @@
     img.alt = place.img ? place.img[1] : '照片待補';
     img.closest('figure').classList.toggle('is-placeholder', !place.img);
     for (const pin of pins) pin.classList.toggle('is-active', pin.dataset.place === key);
+    for (const tab of tabs) tab.setAttribute('aria-pressed', tab.dataset.place === key);
   };
+  // 手機上地圖太小、點太擠，改用一排可以左右滑的學堂名字，點了卡片就在正下方換掉
+  const tabBox = document.querySelector('.place-tabs');
+  const tabs = pins.map(pin => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'place-tab'; b.dataset.place = pin.dataset.place;
+    b.textContent = pin.getAttribute('aria-label');
+    b.setAttribute('aria-pressed', pin.classList.contains('is-active'));
+    b.addEventListener('click', () => { show(b.dataset.place); b.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); });
+    tabBox.append(b);
+    return b;
+  });
+  // 一開始就讓目前選的學堂露出來（只捲這一排，不捲整頁）
+  const active = tabs.find(t => t.getAttribute('aria-pressed') === 'true');
+  if (active) tabBox.scrollLeft = active.offsetLeft - tabBox.offsetLeft - 16;
   for (const pin of pins) {
     pin.title = places[pin.dataset.place].name;
     pin.addEventListener('click', () => show(pin.dataset.place));
