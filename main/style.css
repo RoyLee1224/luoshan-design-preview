@@ -654,3 +654,9 @@ body{background:var(--cream)}
 .path-main p{color:#3d4a55}
 @media (max-width:600px){.path-main{padding:26px 0;margin:0}}
 @media (min-width:981px) and (min-height:640px){.path-main{padding:2.6vh 0}}
+
+/* 2.2：「大家怎麼說」換成學堂提的三題，題目較長（最多三行），電腦一屏時字小一點、照片卡留多一點高度 */
+@media (min-width:981px) and (min-height:640px){
+  .q-title{font-size:clamp(26px,2.2vw,34px);line-height:1.35;margin-bottom:20px}
+  .cards{max-width:calc((100svh - 2 * clamp(36px,7vh,88px) - 300px) / 2 * 4 / 3 * 2 + 28px + 40px)}
+}
