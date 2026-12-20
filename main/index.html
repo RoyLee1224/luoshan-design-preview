@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>抱抱熊學堂｜用陪伴，開啟孩子的明天（設計稿・2.1）</title>
+<title>抱抱熊學堂｜用陪伴，開啟孩子的明天（設計稿・2.2）</title>
+<meta name="claude:search" content="抱抱熊學堂網站的設計稿 2.2 版。米白底色的海報式單頁網站，大字標題、照片與手繪地圖，介紹花東小學堂的課後陪伴、學堂的一年、陪伴故事與如何支持。">
 <meta name="description" content="抱抱熊學堂在花東縱谷經營小學堂，放學後陪孩子寫功課、吃晚餐，也照顧陪伴孩子的老師。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1796281060">
+<link rel="stylesheet" href="style.css?v=1797303194">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter></svg>
 
 <aside class="draft-bar">
-  <p><b>設計稿・2.1</b><br><span class="todo">虛線框</span>＝待學堂補充或確認</p>
+  <p><b>設計稿・2.2</b><br><span class="todo">虛線框</span>＝待學堂補充或確認</p>
   <button type="button" class="draft-toggle" aria-pressed="true">隱藏標記</button>
 </aside>
 
@@ -51,19 +51,17 @@
   <section class="hero">
     <p class="hero-word" aria-hidden="true"><span>陪</span><span>伴</span></p>
     <div class="hero-body">
-      <p class="kicker">花東・十二年的陪伴</p>
-      <h1><span>用陪伴，</span><span>開啟孩子的<b class="circled">明天<svg viewBox="0 0 200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M30 18C70 2 168 4 186 34c14 26-30 46-92 48C40 84 6 66 12 42 16 26 46 12 96 10"/></svg></b>。</span></h1>
-      <p class="lead"><span class="cl">十二年來，</span><span class="cl">我們在花東陪伴數百位孩子。</span><span class="cl">用長期、</span><span class="cl">貼近的陪伴建立信任，</span><span class="cl">陪孩子反思家庭與社區的經驗，</span><span class="cl">長成<span class="underline">自信而獨立的人<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8C40 3 90 10 130 5s50 2 66 1"/></svg></span>。</span></p>
+      <p class="kicker">花東縱谷・課後陪伴・第 12 年</p>
+      <h1><span>用陪伴，</span><span>開啟孩子的明天。</span></h1>
+      <p class="lead"><span class="ln"><span class="cl">我們在花蓮、</span><span class="cl">台東的村子裡經營 <span class="todo">9</span> 間小學堂。</span></span><span class="ln"><span class="cl">孩子放學後，</span><span class="cl">有老師陪著寫功課、</span><span class="cl">一起吃晚餐；</span></span><span class="ln"><span class="cl">寒暑假帶孩子下溪、</span><span class="cl">考古、</span><span class="cl">看電影。</span></span><span class="ln"><span class="cl">我們也照顧陪伴孩子的老師。</span></span></p>
       <div class="actions">
         <a class="btn btn-blue" href="#join">一起支持學堂</a>
         <a class="link" href="#how">看我們怎麼陪伴 ↓</a>
       </div>
     </div>
-    <figure class="hero-photo">
+    <figure class="hero-photo tint tint-pink">
       <img src="../hand/img/hero.jpg" alt="一群孩子在學校前的路上笑著往前跑" width="1400" height="919" fetchpriority="high">
-      <figcaption>願孩子都能自在往前跑。</figcaption>
     </figure>
-    <div class="hero-chain"><img src="../hand/img/cut/chain.webp?v=4" alt="五個剪紙孩子手牽手" width="2200" height="660"></div>
   </section>
 
   <!-- 數字：藍色大字報 -->
@@ -166,47 +164,58 @@
 
   <!-- 各地學堂：名字就是地圖 -->
   <section class="places" id="places">
-    <div class="places-head">
-      <h2 class="poster-title poster-title-sm">從羅山出發</h2>
-      <p>九間小學堂，沿著花東縱谷由北到南。</p>
+    <div class="places-side">
+      <div class="places-head">
+        <h2 class="poster-title poster-title-sm">從羅山出發</h2>
+        <p>九間小學堂，沿著花東縱谷由北到南。</p>
+      </div>
+      <div class="map-paper">
+        <div class="map-box">
+          <svg class="map" viewBox="0 0 360 520" aria-hidden="true">
+            <path class="coast" d="M248 10c8 40 22 80 30 130s8 110 20 160 22 120 30 210"/>
+            <path class="river" d="M180 120c-10 60 10 110-4 170s10 110 0 160"/>
+            <path class="mountain" d="M60 120l30-40 26 40M92 210l28-42 24 42M70 330l30-44 28 44"/>
+            <text class="map-label" x="292" y="150">太平洋</text>
+            <text class="map-label" x="44" y="440">中央山脈</text>
+          </svg>
+          <div class="pins">
+            <button type="button" class="pin has-photo" data-place="chongde" style="left:70.0%;top:8.8%" aria-label="崇德小學堂"><span>崇德</span></button>
+            <button type="button" class="pin" data-place="todo" style="left:45.0%;top:50.4%" aria-label="太平小學堂" data-side="left"><span>太平</span></button>
+            <button type="button" class="pin" data-place="todo" style="left:52.8%;top:55.8%" aria-label="玉里小學堂"><span>玉里</span></button>
+            <button type="button" class="pin" data-place="todo" style="left:41.7%;top:61.2%" aria-label="古風小學堂" data-side="left"><span>古風</span></button>
+            <button type="button" class="pin has-photo" data-place="shiping" style="left:43.9%;top:67.7%" aria-label="石平小學堂" data-side="left"><span>石平</span></button>
+            <button type="button" class="pin" data-place="todo" style="left:57.2%;top:69.6%" aria-label="東里小學堂"><span>東里</span></button>
+            <button type="button" class="pin has-photo" data-place="fuli" style="left:54.4%;top:75.8%" aria-label="富里小學堂" data-side="left"><span>富里</span></button>
+            <button type="button" class="pin has-photo is-start" data-place="luoshan" style="left:60.6%;top:80.0%" aria-label="羅山小學堂"><span>羅山</span></button>
+            <button type="button" class="pin has-photo" data-place="chishang" style="left:51.7%;top:90.4%" aria-label="池上小學堂"><span>池上</span></button>
+          </div>
+        </div>
+        <p class="map-note">位置為示意。<span class="todo">據點清單、苗栗據點待確認</span></p>
+      </div>
     </div>
-    <div class="rail">
-      <ol class="rail-list" aria-label="九間小學堂，由北到南">
-        <li class="rail-item" style="--i:1">
-          <p class="rail-stop"><span class="rail-dot"></span><b class="rail-name">崇德</b><span class="rail-county">秀林鄉</span></p>
-          <figure class="rail-card rail-up" style="--cols:1 / 4;--at:16.7%"><span class="rail-photo"><img src="img/chongde-walk.jpg" alt="放學後，孩子們和大人一起走在崇德村的小路上，回到小學堂" loading="lazy"><span class="rail-credit">照片：慧治基金會 <span class="todo">待授權</span></span></span><figcaption><b>崇德小學堂</b>靠海的學堂，老師每天陪孩子走回學堂。</figcaption></figure>
-        </li>
-        <li class="rail-item" style="--i:2">
-          <p class="rail-stop"><span class="rail-dot"></span><b class="rail-name">太平</b><span class="rail-county">卓溪鄉</span></p>
-        </li>
-        <li class="rail-item" style="--i:3">
-          <p class="rail-stop"><span class="rail-dot"></span><b class="rail-name">玉里</b><span class="rail-county">玉里鎮</span></p>
-        </li>
-        <li class="rail-item" style="--i:4">
-          <p class="rail-stop"><span class="rail-dot"></span><b class="rail-name">古風</b><span class="rail-county">卓溪鄉</span></p>
-        </li>
-        <li class="rail-item" style="--i:5">
-          <p class="rail-stop"><span class="rail-dot"></span><b class="rail-name">石平</b><span class="rail-county">卓溪鄉</span></p>
-          <figure class="rail-card rail-up" style="--cols:4 / 7;--at:50%"><span class="rail-photo"><img src="../hand/img/shiping.jpg" alt="石平小學堂開幕當天，村民、孩子與老師在教室前合照" loading="lazy"></span><figcaption><b>石平小學堂</b>分校停收三十年後，孩子又回來上學了。</figcaption></figure>
-        </li>
-        <li class="rail-item" style="--i:6">
-          <p class="rail-stop"><span class="rail-dot"></span><b class="rail-name">東里</b><span class="rail-county">富里鄉</span></p>
-        </li>
-        <li class="rail-item" style="--i:7">
-          <p class="rail-stop"><span class="rail-dot"></span><b class="rail-name">富里</b><span class="rail-county">富里鄉</span></p>
-          <figure class="rail-card rail-down" style="--cols:5 / 8;--at:83.3%"><span class="rail-photo"><img src="../hand/img/fuli.jpg" alt="富里老街上的富里小學堂" loading="lazy"></span><figcaption><b>富里小學堂</b>搬進富里老街，農會阿姨每天煮晚餐。</figcaption></figure>
-        </li>
-        <li class="rail-item is-start" style="--i:8">
-          <p class="rail-stop"><span class="rail-dot"></span><b class="rail-name">羅山</b><span class="rail-tag">起點</span><span class="rail-county">富里鄉</span></p>
-          <figure class="rail-card rail-up" style="--cols:7 / 10;--at:50%"><span class="rail-photo"><img src="../hand/img/math.jpg" alt="羅山小學堂的孩子在白板前上數學課" loading="lazy"></span><figcaption><b>羅山小學堂</b>一切從這裡開始。</figcaption></figure>
-        </li>
-        <li class="rail-item" style="--i:9">
-          <p class="rail-stop"><span class="rail-dot"></span><b class="rail-name">池上</b><span class="rail-county">池上鄉</span></p>
-          <figure class="rail-card rail-down" style="--cols:8 / 10;--at:75%"><span class="rail-photo"><img src="img/cw-homework.jpg" alt="老師和志工在池上小學堂陪孩子寫作業" loading="lazy"><span class="rail-credit">照片：謝佩穎／天下雜誌 <span class="todo">待授權</span></span></span><figcaption><b>池上小學堂</b>放學後有地方寫作業。</figcaption></figure>
-        </li>
-      </ol>
-    </div>
-    <p class="places-note"><span class="todo">據點清單、太平・玉里・古風・東里的照片與介紹、苗栗據點待確認</span></p>
+    <ul class="place-grid" aria-label="有照片的小學堂，由北到南">
+      <li class="place" data-place="chongde">
+        <figure><span class="place-photo"><img src="img/chongde-walk.jpg" alt="放學後，孩子們和大人一起走在崇德村的小路上，回到小學堂" loading="lazy"><span class="place-credit">照片：慧治基金會 <span class="todo">待授權</span></span></span>
+          <figcaption><b>崇德小學堂<small>秀林鄉</small></b>靠海的學堂，老師每天陪孩子走回學堂。</figcaption></figure>
+      </li>
+      <li class="place" data-place="shiping">
+        <figure><span class="place-photo"><img src="../hand/img/shiping.jpg" alt="石平小學堂開幕當天，村民、孩子與老師在教室前合照" loading="lazy"></span>
+          <figcaption><b>石平小學堂<small>卓溪鄉</small></b>分校停收三十年後，孩子又回來上學了。</figcaption></figure>
+      </li>
+      <li class="place" data-place="fuli">
+        <figure><span class="place-photo"><img src="../hand/img/fuli.jpg" alt="富里老街上的富里小學堂" loading="lazy"><span class="place-credit"><span class="todo">照片待換：要有孩子在裡面</span></span></span>
+          <figcaption><b>富里小學堂<small>富里鄉</small></b>搬進富里老街，農會阿姨每天煮晚餐。</figcaption></figure>
+      </li>
+      <li class="place is-start" data-place="luoshan">
+        <figure><span class="place-photo"><img src="../hand/img/math.jpg" alt="羅山小學堂的孩子在白板前上數學課" loading="lazy"></span>
+          <figcaption><b>羅山小學堂<em>起點</em><small>富里鄉</small></b>一切從這裡開始。</figcaption></figure>
+      </li>
+      <li class="place" data-place="chishang">
+        <figure><span class="place-photo"><img src="img/cw-homework.jpg" alt="老師和志工在池上小學堂陪孩子寫作業" loading="lazy"><span class="place-credit">照片：謝佩穎／天下雜誌 <span class="todo">待授權</span></span></span>
+          <figcaption><b>池上小學堂<small>池上鄉</small></b>放學後有地方寫作業。</figcaption></figure>
+      </li>
+      <li class="place place-todo" data-place="todo"><p><b>太平・玉里・古風・東里</b><span class="todo">照片與介紹待學堂提供</span></p></li>
+    </ul>
   </section>
 
   <!-- 大家怎麼說：左邊張老師的感謝牆固定不動，右邊往下捲，一個問題一屏 -->
@@ -298,6 +307,6 @@
   </div>
 </footer>
 
-<script src="site.js?v=1796281060"></script>
+<script src="site.js?v=1797303194"></script>
 </body>
 </html>

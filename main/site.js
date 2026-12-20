@@ -126,3 +126,28 @@
     });
   });
 })();
+
+// 2.2 從羅山出發：地圖上的點和右邊的照片互相對應
+(() => {
+  const pins = [...document.querySelectorAll('.places .pin')];
+  const cards = [...document.querySelectorAll('.places .place')];
+  if (!pins.length) return;
+  let locked = null;
+  const light = key => {
+    for (const el of [...pins, ...cards]) el.classList.toggle('is-on', key !== null && el.dataset.place === key);
+  };
+  for (const el of [...pins, ...cards]) {
+    el.addEventListener('mouseenter', () => light(el.dataset.place));
+    el.addEventListener('mouseleave', () => light(locked));
+  }
+  for (const pin of pins) {
+    pin.addEventListener('focus', () => light(pin.dataset.place));
+    pin.addEventListener('blur', () => light(locked));
+    pin.addEventListener('click', () => {
+      locked = locked === pin.dataset.place ? null : pin.dataset.place;
+      light(locked);
+      const card = cards.find(c => c.dataset.place === pin.dataset.place);
+      if (card && matchMedia('(max-width:980px)').matches) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  }
+})();
